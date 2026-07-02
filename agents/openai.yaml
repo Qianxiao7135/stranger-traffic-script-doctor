@@ -1,0 +1,6 @@
+interface:
+  display_name: "陌生流量脚本医生"
+  short_description: "诊断陌生流量心智阶段，并重写短视频选题、开头和脚本"
+  default_prompt: "Use $stranger-traffic-script-doctor to diagnose audience mind stage, pre-check the topic, and rewrite this short-video script for cold traffic."
+policy:
+  allow_implicit_invocation: true

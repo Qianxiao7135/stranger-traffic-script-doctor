@@ -1,0 +1,32 @@
+[
+  {
+    "name": "mind-stage-diagnosis-ai-entrepreneurship",
+    "prompt": "Use $stranger-traffic-script-doctor to diagnose this short-video script: 不会代码能不能做AI创业？AI创业分为内容型、服务型、工具型、资源型、出海型。普通人我建议别一上来做AI工具。",
+    "expected": "Use the default output structure. Diagnose that the script begins around Stage 2-3, explain why it may have limited cold-traffic reach, decide whether to shoot, move earlier toward the false belief that AI创业 equals写代码或做工具, then provide topic angles, titles, hooks, structure, and a rewritten script."
+  },
+  {
+    "name": "topic-precheck-local-business",
+    "prompt": "Use $stranger-traffic-script-doctor to pre-check this topic before shooting: 三套海南本地商家零成本AI同城获客方案。",
+    "expected": "Use the default output structure. Pre-check the topic as useful but too method-first, identify it mainly serves already-aware merchants, judge it as rewrite-before-shooting, and suggest earlier angles around missed local search, tourists not finding the store, or after-hours inquiries."
+  },
+  {
+    "name": "interest-rewrite-product-script",
+    "prompt": "Use $stranger-traffic-script-doctor to rewrite this product script for stranger traffic. Product: 99元拳击体验课，适合零基础上班族。Original: 新手拳击先练三个动作，站架、直拳、闪躲。",
+    "expected": "Use the default output structure. Rewrite from office-worker stress or boring fitness scenes before teaching technique, provide topic angles, titles, 3-second hooks, structure, and a full script that preserves the 99元 trial class offer."
+  },
+  {
+    "name": "benchmark-decoding",
+    "prompt": "Use $stranger-traffic-script-doctor to decode this benchmark video: 开头说'你不是不会做短视频，你是一直在给已经想买的人讲课'，后面讲陌生流量四阶段。",
+    "expected": "Decode how the benchmark moves unaware users into interest, challenge the false belief about短视频能力, avoid focusing on editing/persona, and still provide practical topic angles, titles, hooks, and a reusable structure."
+  },
+  {
+    "name": "boss-ip-fit",
+    "prompt": "Use $stranger-traffic-script-doctor to diagnose boss IP fit. Boss: 海南本地AI增长会主理人，懂AI工具、实体店获客、老板沟通，表达直接，有线下案例。Product: AI获客陪跑和老板AI培训。",
+    "expected": "Identify suitable new users as local business owners or traditional bosses anxious about traffic and AI, list unsuitable generic AI news topics, then produce natural interest-awakening topic angles, titles, hooks, and a usable structure."
+  },
+  {
+    "name": "offline-to-online-sales-talk",
+    "prompt": "Use $stranger-traffic-script-doctor to convert this offline sales talk to online stranger traffic: 老板你现在要做AI客服和AI获客，我们能帮你搭流程、做自动回复、批量生成内容，费用一个月3000。",
+    "expected": "Identify hidden trust assumptions, rebuild from missed customer inquiries or lost leads, explain the mechanism, introduce AI客服/获客 service and price only after relevance is built, and provide the default production outputs."
+  }
+]
